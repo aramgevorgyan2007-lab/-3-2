@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Армения</title>
+    <link rel="stylesheet" href="Gevorgyan.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Красивые места в Армении</h1>
+        
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide slide-1">
+                    <img src="i.webp" alt="Горы">
+                    <h2>Красивые пейзажи</h2>
+                    <p>Наслаждайтесь великолепными видами Армении, которые вдохновляют и умиротворяют.</p>
+                </div>
+                <div class="slide slide-2">
+                    <img src="i (2).webp" alt="Природа">
+                    <h2>Удивительная природа</h2>
+                    <p>Откройте для себя удивительные уголки Армении, где природа создала настоящие шедевры.</p>
+                </div>
+                <div class="slide slide-3">
+                    <img src="i (1).webp" alt="Лес">
+                    <h2>Спокойствие леса</h2>
+                    <p>Погрузитесь в атмосферу спокойствия и гармонии, которую можно найти только в глубине леса Армении.</p>
+                </div>
+                <div class="slide slide-4">
+                    <img src="i (3).webp" alt="Озеро">
+                    <h2>Водные просторы</h2>
+                    <p>Ощутите мощь и величие водных стихий в Армении, которые завораживают своей красотой и силой.</p>
+                </div>
+            </div>
+            
+            <button class="btn prev">‹</button>
+            <button class="btn next">›</button>
+        </div>
+        
+        <div class="indicators">
+            <div class="indicator active" data-index="0"></div>
+            <div class="indicator" data-index="1"></div>
+            <div class="indicator" data-index="2"></div>
+            <div class="indicator" data-index="3"></div>
+        </div>
+        
+        <div class="auto-toggle">
+            <span>Автопрокрутка:</span>
+            <button class="toggle-btn" id="toggleAuto">Включена</button>
+        </div>
+        
+        <div class="instructions">
+            <h3>Функциональность слайдера:</h3>
+            <ul>
+                <li>Кнопки "Назад" и "Вперёд" для ручного переключения слайдов</li>
+                <li>Индикаторы для быстрого перехода к конкретному слайду</li>
+                <li>Автоматическое переключение каждые 5 секунд</li>
+                <li>Возможность включить/выключить автопрокрутку</li>
+                <li>Цикличность - после последнего слайда показывается первый</li>
+                <li>Плавные анимации перехода между слайдами</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="Gevorgyan.js"></script>
+</body>
+</html>
